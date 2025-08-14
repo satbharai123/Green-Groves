@@ -1,0 +1,29 @@
+html {
+    scroll-behavior: smooth;
+}
+
+/* Custom animation for cards */
+.card-hover:hover {
+    transform: translateY(-5px);
+    transition: transform 0.3s ease;
+}
+
+/* Hero section background overlay */
+.hero-overlay {
+    background-color: rgba(0, 0, 0, 0.4);
+}
+
+/* Ticker animation */
+@keyframes ticker {
+    0% {
+        transform: translateX(100%);
+    }
+
+    100% {
+        transform: translateX(-100%);
+    }
+}
+
+.ticker {
+    animation: ticker 15s linear infinite;
+}

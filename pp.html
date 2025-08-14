@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Green Groves - Your Gardening Companion</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="font-sans bg-green-50">
+    <!-- Header -->
+    <header class="bg-green-800 text-white sticky top-0 z-50 shadow-lg">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center">
+                <h1 class="text-2xl font-bold">Green Groves</h1>
+            </div>
+            <div id="visitorCount" class="text-sm bg-green-600 px-3 py-1 rounded-full">
+                Visitors: Loading...
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="bg-green-700 text-white shadow-md">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-wrap justify-center md:justify-between items-center py-2">
+                <button id="mobileMenuButton" class="md:hidden px-4 py-2">
+                    <i class="fas fa-bars text-xl"></i>
+                </button>
+                <div id="navLinks" class="hidden md:flex space-x-1 w-full md:w-auto">
+                    <a href="#home" class="nav-link px-4 py-2 hover:bg-green-600 rounded transition">Home</a>
+                    <a href="#techniques" class="nav-link px-4 py-2 hover:bg-green-600 rounded transition">Techniques</a>
+                    <a href="#tools" class="nav-link px-4 py-2 hover:bg-green-600 rounded transition">Tools</a>
+                    <a href="#essentials" class="nav-link px-4 py-2 hover:bg-green-600 rounded transition">Essentials</a>
+                    <a href="#accessories" class="nav-link px-4 py-2 hover:bg-green-600 rounded transition">Accessories</a>
+                    <a href="#videos" class="nav-link px-4 py-2 hover:bg-green-600 rounded transition">Videos</a>
+                    <a href="#books" class="nav-link px-4 py-2 hover:bg-green-600 rounded transition">Books</a>
+                    <a href="#contact" class="nav-link px-4 py-2 hover:bg-green-600 rounded transition">Contact</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu (hidden by default) -->
+    <div id="mobileMenu" class="hidden bg-green-600 text-white md:hidden">
+        <div class="flex flex-col">
+            <a href="#home" class="mobile-nav-link px-4 py-2 hover:bg-green-500">Home</a>
+            <a href="#techniques" class="mobile-nav-link px-4 py-2 hover:bg-green-500">Techniques</a>
+            <a href="#tools" class="mobile-nav-link px-4 py-2 hover:bg-green-500">Tools</a>
+            <a href="#essentials" class="mobile-nav-link px-4 py-2 hover:bg-green-500">Essentials</a>
+            <a href="#accessories" class="mobile-nav-link px-4 py-2 hover:bg-green-500">Accessories</a>
+            <a href="#videos" class="mobile-nav-link px-4 py-2 hover:bg-green-500">Videos</a>
+            <a href="#books" class="mobile-nav-link px-4 py-2 hover:bg-green-500">Books</a>
+            <a href="#contact" class="mobile-nav-link px-4 py-2 hover:bg-green-500">Contact</a>
+        </div>
+    </div>
+
+    <!-- Home Section -->
+    <section id="home" class="relative h-screen flex items-center justify-center">
+        <div class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1632&q=80')] bg-cover bg-center hero-overlay"></div>
+        <div class="container mx-auto px-4 relative z-10 text-center text-white">
+            <h1 class="text-4xl md:text-6xl font-bold mb-6">Grow Your Green Paradise</h1>
+            <p class="text-xl md:text-2xl mb-8 max-w-3xl mx-auto">Discover the joy of gardening with our expert tips, tools, and resources for every plant lover.</p>
+            <div class="flex justify-center space-x-4">
+                <a href="#techniques" class="bg-green-600 hover:bg-green-700 text-white px-6 py-3 rounded-lg font-medium transition">Learn Techniques</a>
+                <a href="#contact" class="bg-white hover:bg-gray-100 text-green-800 px-6 py-3 rounded-lg font-medium transition">Contact Us</a>
+            </div>
+        </div>
+        
+        <!-- Ticker -->
+        <div class="absolute bottom-0 left-0 right-0 bg-green-800 text-white py-2 overflow-hidden">
+            <div class="ticker whitespace-nowrap">
+                <span id="dateTime" class="inline-block px-4">Loading date and time...</span>
+                <span id="location" class="inline-block px-4">Detecting your location...</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gardening Techniques -->
+    <section id="techniques" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12 text-green-800">Gardening Techniques</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Card 1 -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden card-hover transition">
+                    <img src="https://balconygardenparadise.com/wp-content/uploads/2025/01/image-1024x702.jpeg" alt="Terrace Garden" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2 text-green-700">Watering Tips for Terrace Gardens</h3>
+                        <p class="text-gray-600 mb-4">Learn the optimal watering schedule and techniques for your terrace garden to ensure healthy plant growth while conserving water.</p>
+                        <a href="#" class="text-green-600 font-medium hover:text-green-800 transition">Read More →</a>
+                    </div>
+                </div>
+                
+                <!-- Card 2 -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden card-hover transition">
+                    <img src="https://i.pinimg.com/736x/4a/02/b6/4a02b605e006f4d4de006be140ffff0d.jpg" alt="Balcony Plants" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2 text-green-700">Balcony Plant Maintenance</h3>
+                        <p class="text-gray-600 mb-4">Discover how to care for your balcony plants throughout the seasons, from pruning to pest control in limited spaces.</p>
+                        <a href="#" class="text-green-600 font-medium hover:text-green-800 transition">Read More →</a>
+                    </div>
+                </div>
+                
+                <!-- Card 3 -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden card-hover transition">
+                    <img src="https://www.gardendesign.com/pictures/images/675x529Max/site_3/beauty-star-calathea-calathea-ornata-pinstripe-calathea-proven-winners_17336.jpg" alt="Indoor Plants" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2 text-green-700">Best Plants for Indoors</h3>
+                        <p class="text-gray-600 mb-4">Explore our selection of low-maintenance indoor plants that purify air and add natural beauty to your living spaces.</p>
+                        <a href="#" class="text-green-600 font-medium hover:text-green-800 transition">Read More →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gardening Tools -->
+    <section id="tools" class="py-16 bg-green-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12 text-green-800">Essential Gardening Tools</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Tool 1 -->
+                <div class="bg-white p-6 rounded-lg shadow-md text-center card-hover transition">
+                    <img src="https://m.media-amazon.com/images/I/41SzQseKLRL._AC_US750_.jpg" alt="Pruning Shears" class="w-full h-48 object-contain mb-4">
+                    <h3 class="text-xl font-semibold mb-2 text-green-700">Pruning Shears</h3>
+                    <p class="text-gray-600">High-quality bypass pruners for clean cuts on stems and branches up to 3/4" thick. Essential for plant health and shaping.</p>
+                </div>
+                
+                <!-- Tool 2 -->
+                <div class="bg-white p-6 rounded-lg shadow-md text-center card-hover transition">
+                    <img src="https://cdn.mos.cms.futurecdn.net/v2/t:0,l:209,cw:836,ch:836,q:80,w:836/AEvCX9Tcyd4P7ShMHEHpYC.jpg" alt="Garden Trowel" class="w-full h-48 object-contain mb-4">
+                    <h3 class="text-xl font-semibold mb-2 text-green-700">Garden Trowel</h3>
+                    <p class="text-gray-600">Sturdy stainless steel trowel with ergonomic handle for planting, transplanting, and potting with ease and precision.</p>
+                </div>
+                
+                <!-- Tool 3 -->
+                <div class="bg-white p-6 rounded-lg shadow-md text-center card-hover transition">
+                    <img src="https://www.aquaguard5000.com/wp-content/uploads/2023/12/selecting-the-perfect-watering-can-for-garden-plant-care.webp" alt="Watering Can" class="w-full h-48 object-contain mb-4">
+                    <h3 class="text-xl font-semibold mb-2 text-green-700">Watering Can</h3>
+                    <p class="text-gray-600">Galvanized steel watering can with removable rose for gentle watering of seedlings and delicate plants.</p>
+                </div>
+            </div>
+            
+            <!-- Video Embed -->
+            <div class="mt-16 max-w-4xl mx-auto">
+                <h3 class="text-2xl font-semibold text-center mb-6 text-green-700">Pruning Shears Demonstration</h3>
+                <div class="aspect-w-16 aspect-h-9">
+                 <iframe width="695" height="391" src="https://www.youtube.com/embed/wxF5X-PWldc" title="Pruning Shears Explained: Choose the Best Pruners For Your Garden" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gardening Essentials -->
+    <section id="essentials" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12 text-green-800">Gardening Essentials</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Essential 1 -->
+                <div class="bg-green-50 p-6 rounded-lg shadow-md card-hover transition">
+                    <div class="flex items-center mb-4">
+                        <div class="bg-green-100 p-3 rounded-full mr-4">
+                            <i class="fas fa-seedling text-green-600 text-xl"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold text-green-700">Soil & Fertilizers</h3>
+                    </div>
+                    <p class="text-gray-600 mb-4">Learn about different soil types and the best organic fertilizers to nourish your plants for optimal growth and yield.</p>
+                    <ul class="text-gray-600 space-y-2">
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-green-500 mr-2 mt-1"></i>
+                            <span>Compost tea recipes</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-green-500 mr-2 mt-1"></i>
+                            <span>Soil pH balancing</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-green-500 mr-2 mt-1"></i>
+                            <span>Slow-release fertilizers</span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <!-- Essential 2 -->
+                <div class="bg-green-50 p-6 rounded-lg shadow-md card-hover transition">
+                    <div class="flex items-center mb-4">
+                        <div class="bg-green-100 p-3 rounded-full mr-4">
+                            <i class="fas fa-bug text-green-600 text-xl"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold text-green-700">Pesticides & Safety</h3>
+                    </div>
+                    <p class="text-gray-600 mb-4">Natural pest control solutions and safety measures to protect your plants, family, and the environment.</p>
+                    <div class="bg-yellow-50 border-l-4 border-yellow-400 p-4 mb-4">
+                        <p class="text-yellow-700 font-medium">Safety Tip:</p>
+                        <p class="text-gray-600">Always wear gloves and masks when handling chemical pesticides, and consider natural alternatives first.</p>
+                    </div>
+                    <ul class="text-gray-600 space-y-2">
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-green-500 mr-2 mt-1"></i>
+                            <span>Neem oil applications</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-green-500 mr-2 mt-1"></i>
+                            <span>Companion planting</span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <!-- Essential 3 -->
+                <div class="bg-green-50 p-6 rounded-lg shadow-md card-hover transition">
+                    <div class="flex items-center mb-4">
+                        <div class="bg-green-100 p-3 rounded-full mr-4">
+                            <i class="fas fa-leaf text-green-600 text-xl"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold text-green-700">Seeds & Planting</h3>
+                    </div>
+                    <p class="text-gray-600 mb-4">Guidance on selecting quality seeds, proper planting seasons, and care instructions for various plant types.</p>
+                    <div class="mb-4">
+                        <p class="font-medium text-gray-700 mb-2">Planting Calendar:</p>
+                        <div class="grid grid-cols-2 gap-2 text-sm">
+                            <div class="bg-green-100 px-2 py-1 rounded">Spring: Tomatoes</div>
+                            <div class="bg-green-100 px-2 py-1 rounded">Summer: Basil</div>
+                            <div class="bg-green-100 px-2 py-1 rounded">Fall: Kale</div>
+                            <div class="bg-green-100 px-2 py-1 rounded">Winter: Garlic</div>
+                        </div>
+                    </div>
+                    <ul class="text-gray-600 space-y-2">
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-green-500 mr-2 mt-1"></i>
+                            <span>Seed saving techniques</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-green-500 mr-2 mt-1"></i>
+                            <span>Germination tips</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Accessories Section -->
+    <section id="accessories" class="py-16 bg-green-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12 text-green-800">Garden Accessories</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Accessory 1 -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden card-hover transition">
+                    <img src="https://m.media-amazon.com/images/I/71HCTcLmJkL._UF894,1000_QL80_.jpg" alt="Miniature Garden Toys" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2 text-green-700">Miniature Garden Toys</h3>
+                        <p class="text-gray-600 mb-4">Adorable miniature accessories to add whimsy and personality to your garden spaces. Perfect for fairy gardens and children's gardens.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="font-medium text-green-600">From $12.99</span>
+                            <button class="bg-green-600 hover:bg-green-700 text-white px-4 py-2 rounded transition">View Options</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Accessory 2 -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden card-hover transition">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpAZIJbktafEMwmOWpM9rdzuhp-LOAzAr01w&s" alt="Decorative Pebbles" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2 text-green-700">Decorative Pebbles</h3>
+                        <p class="text-gray-600 mb-4">Colorful natural pebbles for pathways, plant decoration, and water features. Available in various sizes and colors.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="font-medium text-green-600">From $8.99</span>
+                            <button class="bg-green-600 hover:bg-green-700 text-white px-4 py-2 rounded transition">View Options</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Accessory 3 -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden card-hover transition">
+                    <img src="https://i5.walmartimages.com/asr/7e6093aa-b94c-4f5b-b8d0-e86b5ac092f6.2c7f2dc8424a83a0fac0394ad021c261.jpeg" alt="Hanging Pots" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2 text-green-700">Hanging Pots & Stands</h3>
+                        <p class="text-gray-600 mb-4">Space-saving vertical gardening solutions with durable materials and stylish designs for indoor and outdoor use.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="font-medium text-green-600">From $19.99</span>
+                            <button class="bg-green-600 hover:bg-green-700 text-white px-4 py-2 rounded transition">View Options</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Videos Section -->
+    <section id="videos" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12 text-green-800">Gardening Tutorials</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Video 1 -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden">
+                    <div class="aspect-w-16 aspect-h-9">
+                       <iframe width="695" height="391" src="https://www.youtube.com/embed/cmXZ9enDsL4" title="CONTAINER GARDENING BASICS: What Every Gardener Should Know" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2 text-green-700">Container Gardening Basics</h3>
+                        <p class="text-gray-600">Learn how to start a thriving container garden even in small spaces with these expert tips and techniques.</p>
+                    </div>
+                </div>
+                
+                <!-- Video 2 -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden">
+                    <div class="aspect-w-16 aspect-h-9">
+<iframe width="695" height="391" src="https://www.youtube.com/embed/egyNJ7xPyoQ" title="Beginner&#39;s Guide to Composting" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2 text-green-700">Composting Made Easy</h3>
+                        <p class="text-gray-600">Discover simple methods to turn your kitchen scraps and yard waste into nutrient-rich compost for your garden.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-12">
+                <a href="#" class="inline-block bg-green-600 hover:bg-green-700 text-white px-6 py-3 rounded-lg font-medium transition">
+                    <i class="fab fa-youtube mr-2"></i> View More Videos
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Books Section -->
+    <section id="books" class="py-16 bg-green-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12 text-green-800">Recommended Books</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Book 1 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden flex flex-col card-hover transition">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQl5XmC7zRqDKk0pxfJFLSTMZHJjZlXjabQfg&s" alt="The Well-Tempered Garden" class="w-full h-48 object-cover">
+                    <div class="p-6 flex-grow">
+                        <h3 class="text-xl font-semibold mb-1 text-green-700">The Well-Tempered Garden</h3>
+                        <p class="text-gray-500 mb-3">by Christopher Lloyd</p>
+                        <p class="text-gray-600 mb-4">A timeless classic that combines practical gardening advice with philosophical insights about creating beautiful outdoor spaces.</p>
+                    </div>
+                    <div class="px-6 pb-6">
+                        <a href="#" class="block w-full bg-green-600 hover:bg-green-700 text-white text-center py-2 rounded transition">Buy Now</a>
+                    </div>
+                </div>
+                
+                <!-- Book 2 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden flex flex-col card-hover transition">
+                    <img src="https://m.media-amazon.com/images/I/91DmEve0VhL.jpg" alt="The Vegetable Gardener's Bible" class="w-full h-48 object-cover">
+                    <div class="p-6 flex-grow">
+                        <h3 class="text-xl font-semibold mb-1 text-green-700">The Vegetable Gardener's Bible</h3>
+                        <p class="text-gray-500 mb-3">by Edward C. Smith</p>
+                        <p class="text-gray-600 mb-4">Comprehensive guide to organic vegetable gardening with proven techniques for high yields and healthy plants.</p>
+                    </div>
+                    <div class="px-6 pb-6">
+                        <a href="#" class="block w-full bg-green-600 hover:bg-green-700 text-white text-center py-2 rounded transition">Buy Now</a>
+                    </div>
+                </div>
+                
+                <!-- Book 3 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden flex flex-col card-hover transition">
+                    <img src="https://images.squarespace-cdn.com/content/v1/54370261e4b05fd6079e4f7f/1636630042767-RUFMUK46VCBM05NFO0I1/plantingnatgard1.jpeg?format=1000w" alt="Planting: A New Perspective" class="w-full h-48 object-cover">
+                    <div class="p-6 flex-grow">
+                        <h3 class="text-xl font-semibold mb-1 text-green-700">Planting: A New Perspective</h3>
+                        <p class="text-gray-500 mb-3">by Piet Oudolf & Noel Kingsbury</p>
+                        <p class="text-gray-600 mb-4">Revolutionary approach to planting design that emphasizes naturalistic plant combinations and ecological considerations.</p>
+                    </div>
+                    <div class="px-6 pb-6">
+                        <a href="#" class="block w-full bg-green-600 hover:bg-green-700 text-white text-center py-2 rounded transition">Buy Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12 text-green-800">Contact Us</h2>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                <!-- About Us -->
+                <div>
+                    <h3 class="text-2xl font-semibold mb-4 text-green-700">About Green Groves</h3>
+                    <p class="text-gray-600 mb-6">We're passionate about helping gardeners of all levels create beautiful, productive green spaces. Our team of horticulturists and gardening enthusiasts is dedicated to providing expert advice, quality products, and inspiring resources.</p>
+                    
+                    <div class="space-y-4">
+                        <div class="flex items-start">
+                            <div class="bg-green-100 p-3 rounded-full mr-4">
+                                <i class="fas fa-map-marker-alt text-green-600"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-medium text-gray-800">Our Location</h4>
+                                <p class="text-gray-600">123 Garden Lane, Greenville, GT 12345</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start">
+                            <div class="bg-green-100 p-3 rounded-full mr-4">
+                                <i class="fas fa-phone-alt text-green-600"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-medium text-gray-800">Call Us</h4>
+                                <p class="text-gray-600">(123) 456-7890</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start">
+                            <div class="bg-green-100 p-3 rounded-full mr-4">
+                                <i class="fas fa-envelope text-green-600"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-medium text-gray-800">Email Us</h4>
+                                <p class="text-gray-600">info@greengroves.com</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-8">
+                        <h4 class="font-medium text-gray-800 mb-3">Business Hours</h4>
+                        <ul class="text-gray-600 space-y-1">
+                            <li class="flex justify-between">
+                                <span>Monday - Friday</span>
+                                <span>9:00 AM - 6:00 PM</span>
+                            </li>
+                            <li class="flex justify-between">
+                                <span>Saturday</span>
+                                <span>10:00 AM - 4:00 PM</span>
+                            </li>
+                            <li class="flex justify-between">
+                                <span>Sunday</span>
+                                <span>Closed</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- Contact Form and Map -->
+                <div>
+                    <div class="bg-green-50 p-6 rounded-lg shadow-md mb-8">
+                        <h3 class="text-2xl font-semibold mb-4 text-green-700">Send Us a Message</h3>
+                        <form id="contactForm">
+                            <div class="mb-4">
+                                <label for="name" class="block text-gray-700 mb-2">Your Name</label>
+                                <input type="text" id="name" name="name" class="w-full px-4 py-2 border border-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-green-500">
+                            </div>
+                            <div class="mb-4">
+                                <label for="email" class="block text-gray-700 mb-2">Email Address</label>
+                                <input type="email" id="email" name="email" class="w-full px-4 py-2 border border-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-green-500">
+                            </div>
+                            <div class="mb-4">
+                                <label for="message" class="block text-gray-700 mb-2">Your Message</label>
+                                <textarea id="message" name="message" rows="4" class="w-full px-4 py-2 border border-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-green-500"></textarea>
+                            </div>
+                            <button type="submit" class="w-full bg-green-600 hover:bg-green-700 text-white py-2 px-4 rounded transition">Send Message</button>
+                        </form>
+                    </div>
+                    
+                    <!-- Map -->
+                    <div class="h-64 rounded-lg overflow-hidden shadow-lg">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.215373510324!2d-73.9878449241646!3d40.75798597138939!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c25855c6480299%3A0x55194ec5a1ae072e!2sTimes%20Square!5e0!3m2!1sen!2sus!4v1689879156542!5m2!1sen!2sus" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-green-800 text-white py-8">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-4 md:mb-0">
+                    <div class="flex items-center">
+                 
+                        <h2 class="text-xl font-bold">Green Groves</h2>
+                    </div>
+                    <p class="text-green-200 mt-2 text-sm">Growing beauty, one plant at a time.</p>
+                </div>
+                
+                <div class="flex space-x-4 mb-4 md:mb-0">
+                    <a href="#" class="text-white hover:text-green-300 transition" aria-label="Facebook">
+                        <i class="fab fa-facebook-f text-xl"></i>
+                    </a>
+                    <a href="#" class="text-white hover:text-green-300 transition" aria-label="Instagram">
+                        <i class="fab fa-instagram text-xl"></i>
+                    </a>
+                    <a href="#" class="text-white hover:text-green-300 transition" aria-label="Twitter">
+                        <i class="fab fa-twitter text-xl"></i>
+                    </a>
+                    <a href="#" class="text-white hover:text-green-300 transition" aria-label="Pinterest">
+                        <i class="fab fa-pinterest-p text-xl"></i>
+                    </a>
+                    <a href="#" class="text-white hover:text-green-300 transition" aria-label="YouTube">
+                        <i class="fab fa-youtube text-xl"></i>
+                    </a>
+                </div>
+                
+                <div class="text-sm text-green-200">
+                    <p>&copy; <span id="currentYear"></span> Green Groves. All rights reserved.</p>
+                </div>
+            </div>
+            
+            <div class="border-t border-green-700 mt-6 pt-6 text-center text-sm text-green-200">
+                <p>Disclaimer: This website is for demonstration purposes only. Product images are placeholders.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="js/script.js"></script>
+
+</body>
+</html>
